@@ -1,0 +1,30 @@
+{
+  "id": "instagram-Df3r5CPoWxW",
+  "url": "https://www.instagram.com/reel/Df3r5CPoWxW/",
+  "platform": "instagram",
+  "platformId": "Df3r5CPoWxW",
+  "creator": "@pasapasa2027",
+  "title": "파사파사 오프닝 파티 — PASA PASA PARTY",
+  "summary": "디자인 프로그램의 선택선과 커서를 연출에 넣어, 포스터가 화면에서 조립되고 다시 풀리는 모습을 보여주는 파티 홍보 영상.",
+  "description": "선택선과 커서를 숨기지 않고 포스터가 만들어지는 과정 자체를 영상으로 보여준다. 분홍색 인물과 청록색 복제 인물로 시선을 모으고, 작은 화면 속 영상만 바꾸며 행사 안내는 고정해 읽을 시간을 준다.",
+  "descriptionSections": [
+    {"heading":"아이디어", "text":"파란 선택선과 커서가 보이는 상태에서 인물과 제목이 자리를 잡는다. 완성된 포스터를 그냥 움직이는 대신, 누군가 눈앞에서 포스터를 편집하는 것처럼 보여주는 연출이다."},
+    {"heading":"움직임과 정보 배치", "text":"중앙 인물과 상단 제목의 위치를 유지한 채, 눈높이 양쪽에 놓인 작은 화면 안에서만 이미지가 빠르게 바뀐다. 움직이는 부분과 읽어야 할 정보를 나눠 짧은 영상에서도 행사명을 놓치지 않게 한다."},
+    {"heading":"색감", "text":"흰 바탕에 선명한 분홍색 글자와 인물을 두고, 뒤에 반복되는 얼굴은 청록색으로 눌렀다. 같은 인물이 늘어서 있어도 분홍빛 중앙 얼굴이 먼저 눈에 들어온다."}
+  ],
+  "descriptionModel": "gpt-6.2-sol",
+  "categories": ["planning-ideas", "filming-effects", "color"],
+  "tags": ["숏폼", "광고"],
+  "addedAt": "2026-11-19T19:54:28+09:00",
+  "durationSeconds": 9.23,
+  "thumbnail": "media/instagram-Df3r5CPoWxW/scene-1.6.webp",
+  "scenes": [
+    {"seconds":0.7,"image":"media/instagram-Df3r5CPoWxW/scene-0.7.webp","description":"흰 화면에서 파란 선택선에 둘러싸인 인물이 비스듬하게 나타난다."},
+    {"seconds":1.6,"image":"media/instagram-Df3r5CPoWxW/scene-1.6.webp","description":"중앙 인물 뒤로 청록색 얼굴들이 반복되고 눈높이 양쪽에 작은 화면이 놓인다."},
+    {"seconds":3.4,"image":"media/instagram-Df3r5CPoWxW/scene-3.4.webp","description":"포스터의 큰 틀은 유지되고 작은 화면 안의 영상이 바뀐다."},
+    {"seconds":5.6,"image":"media/instagram-Df3r5CPoWxW/scene-5.6.webp","description":"분홍색 행사 제목과 하단 안내가 작은 화면의 움직임과 분리돼 있다."},
+    {"seconds":7.5,"image":"media/instagram-Df3r5CPoWxW/scene-7.5.webp","description":"뒤쪽 인물들이 사라지고 파란 선택선과 커서가 다시 눈에 띈다."},
+    {"seconds":8.3,"image":"media/instagram-Df3r5CPoWxW/scene-8.3.webp","description":"흰 바탕에 제목과 날짜가 선택 상자에 담겨 남는다."}
+  ],
+  "sourceNote": "Instagram 원본 릴의 화면과 게시자 캡션을 대조했다. 캡션은 마카티 시네마 스퀘어의 Kino Kwadro에서 열리는 오프닝 파티를 소개한다."
+}
