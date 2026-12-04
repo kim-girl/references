@@ -1,0 +1,25 @@
+{
+  "id":"instagram-DgfC6nRN0HJ",
+  "url":"https://www.instagram.com/reel/DgfC6nRN0HJ/",
+  "platform":"Instagram",
+  "platformId":"DgfC6nRN0HJ",
+  "creator":"@hanpok.archive",
+  "title":"조선의 이상한 집안일",
+  "summary":"한복을 입은 인물들이 바다를 접고, 하늘을 도배하고, 구름을 빨랫줄에 너는 31초짜리 영상.",
+  "description":"바다를 천처럼 들어 올리고, 밤하늘 위에 파란 하늘을 벽지처럼 붙인다. 낯선 소재를 쓰되 인물의 동작은 익숙한 집안일 그대로라, 설명 없이도 무슨 일을 하는지 알아볼 수 있다. 한옥 마당과 대야, 빨랫줄, 빗자루처럼 구체적인 생활 소품을 반복해 비현실적인 장면들을 한 세계로 묶는다.",
+  "descriptionModel":"GPT-6.2 Sol",
+  "categories":["realistic-surreal","planning-ideas","color"],
+  "tags":["숏폼","AI 제작"],
+  "durationSeconds":30.71,
+  "addedAt":"2026-12-04T20:58:53+09:00",
+  "thumbnail":"media/instagram-DgfC6nRN0HJ/scene-3.webp",
+  "scenes":[
+    {"seconds":0.6,"image":"media/instagram-DgfC6nRN0HJ/scene-1.webp","description":"해변에서 두 사람이 바닷물을 천처럼 들어 올린다."},
+    {"seconds":3,"image":"media/instagram-DgfC6nRN0HJ/scene-2.webp","description":"한옥 마당에 커다란 초승달을 세워 두고 대야 앞에서 빨래하듯 손을 움직인다."},
+    {"seconds":7,"image":"media/instagram-DgfC6nRN0HJ/scene-3.webp","description":"인물들이 사다리에 올라 별이 보이는 밤하늘 위로 파란 하늘을 펼친다."},
+    {"seconds":12,"image":"media/instagram-DgfC6nRN0HJ/scene-4.webp","description":"한옥 마당 빨랫줄에 흰 구름들이 걸려 있다."},
+    {"seconds":21,"image":"media/instagram-DgfC6nRN0HJ/scene-5.webp","description":"빗자루로 마당에 흩어진 빛나는 별을 쓸어 모은다."},
+    {"seconds":27,"image":"media/instagram-DgfC6nRN0HJ/scene-6.webp","description":"들판에 놓인 사다리 위에서 긴 도구를 들어 분홍빛 구름에 댄다."}
+  ],
+  "sourceNote":"Instagram 원본 영상과 게시 설명을 확인하고 전 구간을 약 2초 간격으로 검수했다. AI 제작 분류는 게시자의 #aiart 표기에 근거한다."
+}
