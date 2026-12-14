@@ -1,0 +1,67 @@
+{
+  "id": "instagram-Df1tp8rREHp",
+  "url": "https://www.instagram.com/reel/Df1tp8rREHp/",
+  "platform": "instagram",
+  "platformId": "Df1tp8rREHp",
+  "creator": "@bigfatxmyles",
+  "title": "색이 공간을 바꾸는 순간 — Point of Hue",
+  "summary": "빛의 색과 줄무늬, 바닥 반사로 같은 방의 깊이와 폭이 달라 보이게 하는 몰입형 설치 작품.",
+  "description": "검은 바탕 위에 빨강·청록, 주황·파랑처럼 대비가 큰 색을 배치한다. 흰 띠가 사이에 끼어들면서 색 덩어리의 경계가 선명해지고, 줄무늬에서 넓은 그라데이션으로 바뀔 때는 빛이 공간에 번지는 듯 보인다. 벽면의 가로선과 세로선이 교차하고 바닥에도 패턴이 비친다. 한자리에 서 있는 인물이 크기의 기준이 되기 때문에, 빛의 패턴만 달라져도 방의 폭과 깊이가 달라 보인다.",
+  "descriptionSections": [
+    {
+      "heading": "색감",
+      "text": "검은 바탕 위에 빨강·청록, 주황·파랑처럼 대비가 큰 색을 배치한다. 흰 띠가 사이에 끼어들면서 색 덩어리의 경계가 선명해지고, 줄무늬에서 넓은 그라데이션으로 바뀔 때는 빛이 공간에 번지는 듯 보인다."
+    },
+    {
+      "heading": "공간 연출",
+      "text": "벽면의 가로선과 세로선이 교차하고 바닥에도 패턴이 비친다. 한자리에 서 있는 인물이 크기의 기준이 되기 때문에, 빛의 패턴만 달라져도 방의 폭과 깊이가 달라 보인다."
+    }
+  ],
+  "descriptionModel": "gpt-6.2-sol",
+  "categories": [
+    "color",
+    "filming-effects",
+    "planning-ideas"
+  ],
+  "addedAt": "2026-12-15T01:17:15+09:00",
+  "durationSeconds": 14.42,
+  "thumbnail": "media/instagram-Df1tp8rREHp/scene-0.5.webp",
+  "scenes": [
+    {
+      "seconds": 0.5,
+      "image": "media/instagram-Df1tp8rREHp/scene-0.5.webp",
+      "description": "흰색과 청록색의 가로 띠 앞에 인물이 서 있다."
+    },
+    {
+      "seconds": 1.5,
+      "image": "media/instagram-Df1tp8rREHp/scene-1.5.webp",
+      "description": "파란 세로 줄무늬가 긴 흰색 가로선 사이를 채운다."
+    },
+    {
+      "seconds": 3.5,
+      "image": "media/instagram-Df1tp8rREHp/scene-3.5.webp",
+      "description": "빨간빛의 세로 띠와 청록색 격자가 한 화면에 놓인다."
+    },
+    {
+      "seconds": 4.5,
+      "image": "media/instagram-Df1tp8rREHp/scene-4.5.webp",
+      "description": "주황과 파랑의 세로 패턴이 서로 다른 높이에 놓인다."
+    },
+    {
+      "seconds": 7.5,
+      "image": "media/instagram-Df1tp8rREHp/scene-7.5.webp",
+      "description": "초록과 노란색 선이 흰 사각형을 둘러싼다."
+    },
+    {
+      "seconds": 11.5,
+      "image": "media/instagram-Df1tp8rREHp/scene-11.5.webp",
+      "description": "화면 한쪽을 채운 붉은 그라데이션 앞에 인물이 실루엣으로 보인다."
+    },
+    {
+      "seconds": 12.5,
+      "image": "media/instagram-Df1tp8rREHp/scene-12.5.webp",
+      "description": "청록색 가로선과 바닥 반사가 공간을 가로지른다."
+    }
+  ],
+  "sourceNote": "Instagram 릴 화면과 게시자 캡션을 참고했다. 이 릴은 게시자가 12분 길이라고 소개한 설치 작품의 일부다."
+}
