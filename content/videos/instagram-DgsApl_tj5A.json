@@ -1,0 +1,61 @@
+{
+  "id": "instagram-DgsApl_tj5A",
+  "url": "https://www.instagram.com/reel/DgsApl_tj5A/",
+  "platform": "instagram",
+  "platformId": "DgsApl_tj5A",
+  "creator": "@camillo_sancisi",
+  "title": "종이 조각으로 꾸민 크리스마스 트리",
+  "summary": "종이 벽난로와 선물 상자가 차례로 나타나고, 빨간 별이 트리 꼭대기에 닿으며 마무리되는 스톱모션.",
+  "description": "빈 종이에 벽난로, 트리, 선물 상자가 차례로 들어온다. 초록색 커팅 매트를 그대로 배경에 남겨, 완성된 장식뿐 아니라 작업대 위에서 종이 조각들이 한 장면으로 조립되는 재미를 보여준다. 트리가 거의 완성된 뒤에도 빨간 별 하나가 화면을 가로지른다. 별의 위치를 따라가다 보면 트리 꼭대기에 닿는 순간이 짧은 영상의 결말이 된다.",
+  "descriptionSections": [
+    {
+      "heading": "종이로 장면 쌓기",
+      "text": "빈 종이에 벽난로, 트리, 선물 상자가 차례로 들어온다. 초록색 커팅 매트를 그대로 배경에 남겨, 완성된 장식뿐 아니라 작업대 위에서 종이 조각들이 한 장면으로 조립되는 재미를 보여준다."
+    },
+    {
+      "heading": "마지막 장식을 작은 이야기로",
+      "text": "트리가 거의 완성된 뒤에도 빨간 별 하나가 화면을 가로지른다. 별의 위치를 따라가다 보면 트리 꼭대기에 닿는 순간이 짧은 영상의 결말이 된다."
+    }
+  ],
+  "descriptionModel": "gpt-6.2-sol",
+  "categories": [
+    "filming-effects",
+    "planning-ideas"
+  ],
+  "addedAt": "2026-12-15T01:20:49+09:00",
+  "durationSeconds": 8.06,
+  "thumbnail": "media/instagram-DgsApl_tj5A/scene-7.25.webp",
+  "scenes": [
+    {
+      "seconds": 0.75,
+      "image": "media/instagram-DgsApl_tj5A/scene-0.75.webp",
+      "description": "빈 종이 위에 벽난로가 나타난다."
+    },
+    {
+      "seconds": 1.75,
+      "image": "media/instagram-DgsApl_tj5A/scene-1.75.webp",
+      "description": "벽난로 옆에 종이로 만든 트리가 자리를 잡는다."
+    },
+    {
+      "seconds": 3.25,
+      "image": "media/instagram-DgsApl_tj5A/scene-3.25.webp",
+      "description": "트리 아래에 선물 상자가 놓이고 벽난로에 불빛이 보인다."
+    },
+    {
+      "seconds": 4.75,
+      "image": "media/instagram-DgsApl_tj5A/scene-4.75.webp",
+      "description": "빨간 별이 벽난로 쪽을 지나간다."
+    },
+    {
+      "seconds": 5.75,
+      "image": "media/instagram-DgsApl_tj5A/scene-5.75.webp",
+      "description": "빨간 별이 트리 꼭대기에 놓인다."
+    },
+    {
+      "seconds": 7.25,
+      "image": "media/instagram-DgsApl_tj5A/scene-7.25.webp",
+      "description": "트리와 벽난로, 선물이 한 화면에 보인다."
+    }
+  ],
+  "sourceNote": "Instagram 원본 화면과 게시자 캡션을 참고했다. 게시자는 손으로 만든 종이 애니메이션 테스트라고 설명했다."
+}
