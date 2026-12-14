@@ -1,0 +1,71 @@
+{
+  "id": "instagram-DfGz0uDCY4D",
+  "url": "https://www.instagram.com/reel/DfGz0uDCY4D/",
+  "platform": "instagram",
+  "platformId": "DfGz0uDCY4D",
+  "creator": "@okitabinadineydi",
+  "title": "종이 창 너머로 펼쳐지는 정오 — Midi Pile",
+  "summary": "종이를 오려 만든 여러 겹의 그림이 페이지를 넘길 때마다 작은 무대처럼 펼쳐지는 그림책 소개 영상.",
+  "description": "페이지에 뚫린 사각형 안으로 앞장의 인물과 뒤쪽의 풍경이 겹쳐 보인다. 페이지를 한 장씩 들면 가려졌던 부분이 드러나, 평면 그림이 작은 무대처럼 보인다. 책을 비스듬히 내려다보는 구도를 유지하면서 항구, 거리, 정원으로 풍경을 바꾼다. 종이의 두께와 그림자를 숨기지 않아, 컷을 바꾸지 않고도 다음 공간을 들여다보는 느낌을 준다.",
+  "descriptionSections": [
+    {
+      "heading": "종이 창으로 만드는 깊이",
+      "text": "페이지에 뚫린 사각형 안으로 앞장의 인물과 뒤쪽의 풍경이 겹쳐 보인다. 페이지를 한 장씩 들면 가려졌던 부분이 드러나, 평면 그림이 작은 무대처럼 보인다."
+    },
+    {
+      "heading": "페이지 넘김을 장면 전환으로",
+      "text": "책을 비스듬히 내려다보는 구도를 유지하면서 항구, 거리, 정원으로 풍경을 바꾼다. 종이의 두께와 그림자를 숨기지 않아, 컷을 바꾸지 않고도 다음 공간을 들여다보는 느낌을 준다."
+    }
+  ],
+  "descriptionModel": "gpt-6.2-sol",
+  "categories": [
+    "planning-ideas",
+    "filming-effects"
+  ],
+  "addedAt": "2026-12-15T01:22:15+09:00",
+  "durationSeconds": 47.3,
+  "thumbnail": "media/instagram-DfGz0uDCY4D/scene-2.webp",
+  "scenes": [
+    {
+      "seconds": 2,
+      "image": "media/instagram-DfGz0uDCY4D/scene-2.webp",
+      "description": "종이 창 너머로 붉은 선체가 보인다."
+    },
+    {
+      "seconds": 7,
+      "image": "media/instagram-DfGz0uDCY4D/scene-7.webp",
+      "description": "항구 풍경 앞쪽에 여러 인물이 겹쳐 보인다."
+    },
+    {
+      "seconds": 12,
+      "image": "media/instagram-DfGz0uDCY4D/scene-12.webp",
+      "description": "페이지가 넘어가며 색색의 건물이 나타난다."
+    },
+    {
+      "seconds": 18,
+      "image": "media/instagram-DfGz0uDCY4D/scene-18.webp",
+      "description": "건물과 정원 풍경이 종이 틀 안에 겹쳐 보인다."
+    },
+    {
+      "seconds": 24,
+      "image": "media/instagram-DfGz0uDCY4D/scene-24.webp",
+      "description": "나무와 붉은 잎이 화면을 채운다."
+    },
+    {
+      "seconds": 30,
+      "image": "media/instagram-DfGz0uDCY4D/scene-30.webp",
+      "description": "나무와 울타리 사이로 인물이 보인다."
+    },
+    {
+      "seconds": 36,
+      "image": "media/instagram-DfGz0uDCY4D/scene-36.webp",
+      "description": "붉은 문틀 뒤로 잎과 무늬가 겹친다."
+    },
+    {
+      "seconds": 44,
+      "image": "media/instagram-DfGz0uDCY4D/scene-44.webp",
+      "description": "청록색 표지에 MIDI PILE 제목이 드러난다."
+    }
+  ],
+  "sourceNote": "Instagram 원본 영상과 게시자 캡션을 참고했다. 레이저 커팅으로 장면을 구성했다는 설명은 게시자 캡션에 따른다."
+}
